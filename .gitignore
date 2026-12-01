@@ -1,0 +1,23 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Model artifacts
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+runs/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+*.log
